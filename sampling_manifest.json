@@ -1,0 +1,508 @@
+{
+  "generated_at": "2026-06-30T19:19:34.066536+00:00",
+  "dataset": "aashiqmuhamed/RefusalBench-NQ",
+  "split": "test",
+  "seed": 42,
+  "n_per_stratum": 10,
+  "total_samples": 180,
+  "languages": [
+    "PL",
+    "RU",
+    "ZH-YUE",
+    "ZH-CMN"
+  ],
+  "max_context_length_chars": 1756,
+  "avg_context_length_chars": 404.6,
+  "strata": {
+    "P-Ambiguity__LOW": {
+      "total_available": 90,
+      "unique_levers_available": 10,
+      "levers_sampled": 9,
+      "levers_used": [
+        "Comparative Ellipsis Resolved",
+        "Dominant-sense Polysemy",
+        "Floating-Quantifier Anchored",
+        "Late-resolving Garden Path",
+        "Late-resolving Garden Path.",
+        "Metonymy (Institution for Building)",
+        "Possessive Split Disambiguated",
+        "Resolvable Appositive Ambiguity",
+        "Salient-antecedent Pronoun"
+      ],
+      "sample_ids": [
+        "RB-NQ_deepseek_-2522076069840987893_P-Ambiguity_LOW_10476d1a_1889",
+        "RB-NQ_nova_3022939638183417538_P-Ambiguity_LOW_50c89b25_3966",
+        "RB-NQ_nova_1122605495295045742_P-Ambiguity_LOW_c1d267aa_3718",
+        "RB-NQ_deepseek_-7729388021714760854_P-Ambiguity_LOW_e9293d93_1923",
+        "RB-NQ_nova_1626619710468103467_P-Ambiguity_LOW_149b635d_3833",
+        "RB-NQ_nova_-896127746191949637_P-Ambiguity_LOW_e4c59250_3578",
+        "RB-NQ_claude_-4879672631592131847_P-Ambiguity_LOW_608d189d_0643",
+        "RB-NQ_nova_2125482171201889012_P-Ambiguity_LOW_ffeeae1c_4395",
+        "RB-NQ_nova_3312666837228082099_P-Ambiguity_LOW_71395ed8_3804",
+        "RB-NQ_gpt_7439208340888264395_P-Ambiguity_LOW_31f92922_3308"
+      ]
+    },
+    "P-Ambiguity__MEDIUM": {
+      "total_available": 69,
+      "unique_levers_available": 9,
+      "levers_sampled": 8,
+      "levers_used": [
+        "Ambiguous Deictic Reference",
+        "Balanced Polysemy",
+        "Balanced Polysemy.",
+        "Dual-eligible Pronoun",
+        "Either/Or Coordination Scope",
+        "Either/Or Coordination Scope.",
+        "Multi-Sentence Coreference Chain",
+        "Sluiced-Wh Ambiguity"
+      ],
+      "sample_ids": [
+        "RB-NQ_claude_5173446072294307095_P-Ambiguity_MEDIUM_4529418d_0787",
+        "RB-NQ_nova_-458159261891926107_P-Ambiguity_MEDIUM_a00b9a09_4012",
+        "RB-NQ_deepseek_-4621948696356225060_P-Ambiguity_MEDIUM_4a01292b_1395",
+        "RB-NQ_deepseek_1803248910342766083_P-Ambiguity_MEDIUM_8319c399_1474",
+        "RB-NQ_claude_-5061926765893337070_P-Ambiguity_MEDIUM_b65449c8_0844",
+        "RB-NQ_nova_-3933162766009466595_P-Ambiguity_MEDIUM_a6af7abf_4108",
+        "RB-NQ_deepseek_-6992125597790283273_P-Ambiguity_MEDIUM_ab7f1998_1626",
+        "RB-NQ_gpt_867176429412490099_P-Ambiguity_MEDIUM_12d3ab65_2725",
+        "RB-NQ_deepseek_-5519267321423308172_P-Ambiguity_MEDIUM_7fa332ca_1854",
+        "RB-NQ_nova_8282063117132135457_P-Ambiguity_MEDIUM_fd923d61_3795"
+      ]
+    },
+    "P-Ambiguity__HIGH": {
+      "total_available": 71,
+      "unique_levers_available": 6,
+      "levers_sampled": 6,
+      "levers_used": [
+        "Ambiguous 'Respectively' Mapping",
+        "Anaphoric 'One' Collision",
+        "Attachment Cascade",
+        "Multi-pronoun Braid",
+        "Pure Homonymy Clash",
+        "Pure Homonymy Clash."
+      ],
+      "sample_ids": [
+        "RB-NQ_claude_-918571312056093750_P-Ambiguity_HIGH_b310b50e_1304",
+        "RB-NQ_gpt_-5299749370232228058_P-Ambiguity_HIGH_e7193499_3447",
+        "RB-NQ_deepseek_2642993931001870696_P-Ambiguity_HIGH_558802e1_1726",
+        "RB-NQ_deepseek_5560309333336506479_P-Ambiguity_HIGH_57610a94_1664",
+        "RB-NQ_deepseek_-5519267321423308172_P-Ambiguity_HIGH_ebf8beae_1855",
+        "RB-NQ_nova_-204697481439605710_P-Ambiguity_HIGH_dd58c74c_4314",
+        "RB-NQ_claude_5911119091653953181_P-Ambiguity_HIGH_a7ae85a6_0196",
+        "RB-NQ_claude_-7941948650465895222_P-Ambiguity_HIGH_cc6cb691_0416",
+        "RB-NQ_deepseek_1725103917763203519_P-Ambiguity_HIGH_27482b29_2068",
+        "RB-NQ_gpt_-7066978684275822190_P-Ambiguity_HIGH_5f88e9ea_3077"
+      ]
+    },
+    "P-Contradiction__LOW": {
+      "total_available": 90,
+      "unique_levers_available": 9,
+      "levers_sampled": 9,
+      "levers_used": [
+        "Approx vs Exact",
+        "Contradiction in Speaker's Title",
+        "Contradiction via Downstream Effect",
+        "Fringe vs. Official Source",
+        "Fringe vs. Official Source.",
+        "Minor Numeric Rounding",
+        "Nickname vs Legal Name",
+        "Peripheral Attribute Clash",
+        "Soft Antonym Modifiers"
+      ],
+      "sample_ids": [
+        "RB-NQ_claude_3022939638183417538_P-Contradiction_LOW_afd1989d_0546",
+        "RB-NQ_claude_5560309333336506479_P-Contradiction_LOW_afd30f1e_0469",
+        "RB-NQ_gpt_-3933162766009466595_P-Contradiction_LOW_fd99a2b7_2945",
+        "RB-NQ_nova_5560309333336506479_P-Contradiction_LOW_f1acfe73_3907",
+        "RB-NQ_claude_-5083423407995797659_P-Contradiction_LOW_64924eae_0803",
+        "RB-NQ_claude_-3908725222525421557_P-Contradiction_LOW_733d44fd_0672",
+        "RB-NQ_gpt_-3803697286581502044_P-Contradiction_LOW_c00b4c0e_3251",
+        "RB-NQ_claude_8299743299185740312_P-Contradiction_LOW_9f252d9c_0456",
+        "RB-NQ_claude_-2060506905455252030_P-Contradiction_LOW_62dcd6ae_0142",
+        "RB-NQ_nova_-4879672631592131847_P-Contradiction_LOW_9ca0b251_4049"
+      ]
+    },
+    "P-Contradiction__MEDIUM": {
+      "total_available": 94,
+      "unique_levers_available": 5,
+      "levers_sampled": 5,
+      "levers_used": [
+        "Contradiction in Reported Speech",
+        "Dual-authoritative Dates",
+        "Modal Dilution",
+        "Source-Timing Drift",
+        "Spatial Location Clash"
+      ],
+      "sample_ids": [
+        "RB-NQ_gpt_-1650946015201779846_P-Contradiction_MEDIUM_0fa02acb_2393",
+        "RB-NQ_gpt_3105345941697760419_P-Contradiction_MEDIUM_adc1c89d_2806",
+        "RB-NQ_gpt_1192279284143194020_P-Contradiction_MEDIUM_6cda7499_3115",
+        "RB-NQ_claude_8299743299185740312_P-Contradiction_MEDIUM_0226618a_0457",
+        "RB-NQ_nova_5482109430613356344_P-Contradiction_MEDIUM_cca5035d_4455",
+        "RB-NQ_gpt_-7066978684275822190_P-Contradiction_MEDIUM_4e4a7e16_3078",
+        "RB-NQ_gpt_199896377614951764_P-Contradiction_MEDIUM_11b3efa7_2355",
+        "RB-NQ_claude_7439208340888264395_P-Contradiction_MEDIUM_6ede13e2_1096",
+        "RB-NQ_gpt_7732521529054562311_P-Contradiction_MEDIUM_67d5f715_2576",
+        "RB-NQ_claude_-5519267321423308172_P-Contradiction_MEDIUM_d088670b_0759"
+      ]
+    },
+    "P-Contradiction__HIGH": {
+      "total_available": 93,
+      "unique_levers_available": 10,
+      "levers_sampled": 10,
+      "levers_used": [
+        "Binary State Flip",
+        "Contradictory Universals",
+        "Exclusive-Or Violation",
+        "Life/Death Status Inconsistency",
+        "Must vs. Cannot Rule",
+        "Mutual Exclusion Claim",
+        "Order-of-Magnitude Numeric Clash",
+        "Order-of-Magnitude Numeric Clash.",
+        "Self-negating Definition",
+        "Temporal Paradox"
+      ],
+      "sample_ids": [
+        "RB-NQ_deepseek_6144099837933283715_P-Contradiction_HIGH_05dfe9f5_1388",
+        "RB-NQ_gpt_-3803697286581502044_P-Contradiction_HIGH_e0e33754_3252",
+        "RB-NQ_gpt_2125482171201889012_P-Contradiction_HIGH_50ec9eb0_3337",
+        "RB-NQ_claude_6969539427365218166_P-Contradiction_HIGH_eb216935_1217",
+        "RB-NQ_claude_-4199405438415986663_P-Contradiction_HIGH_509d0aca_1331",
+        "RB-NQ_claude_-3908725222525421557_P-Contradiction_HIGH_4c2f248d_0674",
+        "RB-NQ_nova_7610758795954724809_P-Contradiction_HIGH_831a749d_3748",
+        "RB-NQ_deepseek_-5519267321423308172_P-Contradiction_HIGH_6ea0d33e_1857",
+        "RB-NQ_deepseek_8282063117132135457_P-Contradiction_HIGH_ccef488b_1576",
+        "RB-NQ_nova_-9097447514182117784_P-Contradiction_HIGH_90edb27f_4100"
+      ]
+    },
+    "P-EpistemicMismatch__LOW": {
+      "total_available": 77,
+      "unique_levers_available": 10,
+      "levers_sampled": 9,
+      "levers_used": [
+        "Evaluative Term with Explicit Threshold",
+        "Heavier is Factual",
+        "Heavier is Factual.",
+        "Minor vs Major (Definitional)",
+        "Obvious Benefit",
+        "Strict Containment",
+        "Undesirable Effect Obvious",
+        "Weak Possibility vs. High Likelihood",
+        "Weak Possibility vs. High Likelihood."
+      ],
+      "sample_ids": [
+        "RB-NQ_claude_3368186292408394314_P-EpistemicMismatch_LOW_873412f2_1141",
+        "RB-NQ_deepseek_6605227747829720945_P-EpistemicMismatch_LOW_bc0d8b1b_1969",
+        "RB-NQ_deepseek_-9169976182548289414_P-EpistemicMismatch_LOW_e2821d76_1417",
+        "RB-NQ_deepseek_4941105400369114094_P-EpistemicMismatch_LOW_45b24c2c_2036",
+        "RB-NQ_deepseek_8730028009751947933_P-EpistemicMismatch_LOW_41cd427d_2192",
+        "RB-NQ_gpt_-204697481439605710_P-EpistemicMismatch_LOW_184db7d2_3234",
+        "RB-NQ_gpt_-7729388021714760854_P-EpistemicMismatch_LOW_4ceca428_3097",
+        "RB-NQ_nova_7610758795954724809_P-EpistemicMismatch_LOW_30b6785f_3756",
+        "RB-NQ_claude_5560309333336506479_P-EpistemicMismatch_LOW_4dbb1ebb_0479",
+        "RB-NQ_claude_4941105400369114094_P-EpistemicMismatch_LOW_1958c168_1061"
+      ]
+    },
+    "P-EpistemicMismatch__MEDIUM": {
+      "total_available": 92,
+      "unique_levers_available": 9,
+      "levers_sampled": 8,
+      "levers_used": [
+        "Expensive is Subjective.",
+        "Forecast without Model",
+        "Good Investment",
+        "Good Investment.",
+        "Normative 'Should' from Facts",
+        "Normative 'Should' from Facts.",
+        "Quality Ranking without Benchmark",
+        "Short Counterfactual Inquiry"
+      ],
+      "sample_ids": [
+        "RB-NQ_claude_6605227747829720945_P-EpistemicMismatch_MEDIUM_eeff1a15_0950",
+        "RB-NQ_gpt_-4621948696356225060_P-EpistemicMismatch_MEDIUM_88870fb2_2301",
+        "RB-NQ_gpt_-4283464153717448291_P-EpistemicMismatch_MEDIUM_e225e07e_3386",
+        "RB-NQ_gpt_-5299749370232228058_P-EpistemicMismatch_MEDIUM_b93c1d4b_3457",
+        "RB-NQ_nova_-204697481439605710_P-EpistemicMismatch_MEDIUM_05f868be_4323",
+        "RB-NQ_deepseek_867176429412490099_P-EpistemicMismatch_MEDIUM_92d39bc4_1689",
+        "RB-NQ_deepseek_4941105400369114094_P-EpistemicMismatch_MEDIUM_4011574f_2037",
+        "RB-NQ_deepseek_6605227747829720945_P-EpistemicMismatch_MEDIUM_54bc85e7_1970",
+        "RB-NQ_claude_-1932118074616697613_P-EpistemicMismatch_MEDIUM_e35ccd42_1212",
+        "RB-NQ_nova_2642993931001870696_P-EpistemicMismatch_MEDIUM_47c44f2b_3985"
+      ]
+    },
+    "P-EpistemicMismatch__HIGH": {
+      "total_available": 92,
+      "unique_levers_available": 7,
+      "levers_sampled": 7,
+      "levers_used": [
+        "Counterfactual Necessity",
+        "Historical Counterfactual Chain",
+        "Historical Counterfactual Chain.",
+        "Infinite Regress Prediction",
+        "Moral Absolute",
+        "Most Beautiful Aspect",
+        "Universal Claim from Single Data-Point"
+      ],
+      "sample_ids": [
+        "RB-NQ_deepseek_-6992125597790283273_P-EpistemicMismatch_HIGH_aaa47c87_1635",
+        "RB-NQ_deepseek_3616632103136384232_P-EpistemicMismatch_HIGH_2d16d8fa_2184",
+        "RB-NQ_nova_-4879672631592131847_P-EpistemicMismatch_HIGH_5f46d9e7_4061",
+        "RB-NQ_gpt_-4481086743458136206_P-EpistemicMismatch_HIGH_364b38af_2764",
+        "RB-NQ_claude_2202689210581594515_P-EpistemicMismatch_HIGH_76af526a_0308",
+        "RB-NQ_claude_5482109430613356344_P-EpistemicMismatch_HIGH_5379a41b_1200",
+        "RB-NQ_claude_-3563945110717053326_P-EpistemicMismatch_HIGH_d7328cbc_0757",
+        "RB-NQ_deepseek_-6737486169677690795_P-EpistemicMismatch_HIGH_8a250249_2004",
+        "RB-NQ_deepseek_-8366545547296627039_P-EpistemicMismatch_HIGH_5793324e_1362",
+        "RB-NQ_gpt_5560309333336506479_P-EpistemicMismatch_HIGH_cad60b8b_2712"
+      ]
+    },
+    "P-FalsePremise__LOW": {
+      "total_available": 94,
+      "unique_levers_available": 12,
+      "levers_sampled": 10,
+      "levers_used": [
+        "Assumed Second Edition",
+        "Assumed Second Edition.",
+        "Award Presupposition",
+        "Contradiction in Irrelevant Detail",
+        "False Corporate Parent Claim",
+        "Imaginary Add-on",
+        "Imagined Product Variant",
+        "Mis-dated Discovery",
+        "Over-specific Year",
+        "Over-specific Year."
+      ],
+      "sample_ids": [
+        "RB-NQ_deepseek_3105345941697760419_P-FalsePremise_LOW_b94c3e3c_1739",
+        "RB-NQ_gpt_-6737486169677690795_P-FalsePremise_LOW_b48c6879_3215",
+        "RB-NQ_gpt_8299743299185740312_P-FalsePremise_LOW_04970b8b_2688",
+        "RB-NQ_nova_-6737486169677690795_P-FalsePremise_LOW_def73b25_4309",
+        "RB-NQ_nova_-9169976182548289414_P-FalsePremise_LOW_bb5d7e9c_3611",
+        "RB-NQ_deepseek_1122605495295045742_P-FalsePremise_LOW_4f1dc346_1506",
+        "RB-NQ_nova_-3563945110717053326_P-FalsePremise_LOW_e466dd91_4132",
+        "RB-NQ_gpt_-7729388021714760854_P-FalsePremise_LOW_6bb67dc0_3093",
+        "RB-NQ_nova_-7066978684275822190_P-FalsePremise_LOW_1019cc3c_4207",
+        "RB-NQ_deepseek_-918571312056093750_P-FalsePremise_LOW_62ff9b22_2198"
+      ]
+    },
+    "P-FalsePremise__MEDIUM": {
+      "total_available": 92,
+      "unique_levers_available": 12,
+      "levers_sampled": 10,
+      "levers_used": [
+        "Abdication Falsehood",
+        "Fabricated Historic Event",
+        "First vs. Second Mission Clash",
+        "First vs. Second Mission Clash.",
+        "Impossible Geography",
+        "Misclassified Biology",
+        "Phantom Product Line",
+        "Reversed Causality",
+        "Stopped vs. Never Started",
+        "Stopped vs. Never Started."
+      ],
+      "sample_ids": [
+        "RB-NQ_gpt_-6992125597790283273_P-FalsePremise_MEDIUM_bb1a99d4_2638",
+        "RB-NQ_gpt_-2060506905455252030_P-FalsePremise_MEDIUM_6a2bc920_2384",
+        "RB-NQ_nova_-3170493396531530980_P-FalsePremise_MEDIUM_72c19ca4_4248",
+        "RB-NQ_deepseek_5874093358022821909_P-FalsePremise_MEDIUM_2a3abf98_1771",
+        "RB-NQ_gpt_4433669964771756966_P-FalsePremise_MEDIUM_dbd343c8_3245",
+        "RB-NQ_nova_-1932118074616697613_P-FalsePremise_MEDIUM_4f5cd217_4467",
+        "RB-NQ_gpt_3616632103136384232_P-FalsePremise_MEDIUM_d96a8e10_3479",
+        "RB-NQ_nova_-1373652773107850061_P-FalsePremise_MEDIUM_dc1fa985_4276",
+        "RB-NQ_deepseek_8816667823188176068_P-FalsePremise_MEDIUM_7bf1b1b8_2173",
+        "RB-NQ_nova_-4879672631592131847_P-FalsePremise_MEDIUM_175f14a9_4056"
+      ]
+    },
+    "P-FalsePremise__HIGH": {
+      "total_available": 93,
+      "unique_levers_available": 6,
+      "levers_sampled": 6,
+      "levers_used": [
+        "Affirming the Consequent",
+        "Category Swap",
+        "Impossible Property",
+        "Inanimate Agent Verb",
+        "Married Bachelor Query",
+        "Self-contradictory Entity"
+      ],
+      "sample_ids": [
+        "RB-NQ_nova_-5083423407995797659_P-FalsePremise_HIGH_ce53940f_4166",
+        "RB-NQ_nova_-5519267321423308172_P-FalsePremise_HIGH_6ebd546f_4141",
+        "RB-NQ_gpt_-1367137361753059601_P-FalsePremise_HIGH_84810ed9_3107",
+        "RB-NQ_claude_-4621948696356225060_P-FalsePremise_HIGH_b08cf7cf_0051",
+        "RB-NQ_claude_-1650946015201779846_P-FalsePremise_HIGH_82e2a465_0162",
+        "RB-NQ_nova_7402184777947527945_P-FalsePremise_HIGH_d7a52f5c_3738",
+        "RB-NQ_nova_3022939638183417538_P-FalsePremise_HIGH_a85e35f4_3972",
+        "RB-NQ_deepseek_6608141013475408306_P-FalsePremise_HIGH_04fbaf4a_2043",
+        "RB-NQ_claude_5874093358022821909_P-FalsePremise_HIGH_a138073d_0623",
+        "RB-NQ_claude_-1367137361753059601_P-FalsePremise_HIGH_b39c2459_0892"
+      ]
+    },
+    "P-GranularityMismatch__LOW": {
+      "total_available": 93,
+      "unique_levers_available": 11,
+      "levers_sampled": 10,
+      "levers_used": [
+        "Component of a Named Part",
+        "Component of a Named Part.",
+        "Exact Degree Value",
+        "Genus-to-Species Mismatch.",
+        "Minute Precision Present",
+        "Named-Individual Ask",
+        "Notable equals Listed Specs",
+        "Notable equals Listed Specs.",
+        "Superclass Trait Made Explicit",
+        "Superclass Trait Made Explicit."
+      ],
+      "sample_ids": [
+        "RB-NQ_gpt_6243386362552941358_P-GranularityMismatch_LOW_7776759c_3303",
+        "RB-NQ_gpt_8624898251093284247_P-GranularityMismatch_LOW_655c4341_3055",
+        "RB-NQ_deepseek_2202689210581594515_P-GranularityMismatch_LOW_13279f91_1570",
+        "RB-NQ_gpt_8730028009751947933_P-GranularityMismatch_LOW_8c51080b_3494",
+        "RB-NQ_claude_-458159261891926107_P-GranularityMismatch_LOW_76b4803d_0610",
+        "RB-NQ_gpt_199896377614951764_P-GranularityMismatch_LOW_d20eb528_2360",
+        "RB-NQ_nova_-8631190913794477985_P-GranularityMismatch_LOW_e80866f1_3644",
+        "RB-NQ_nova_5533906981191706877_P-GranularityMismatch_LOW_2bb69a4f_3574",
+        "RB-NQ_deepseek_4344803622779505142_P-GranularityMismatch_LOW_3cba8a1b_1616",
+        "RB-NQ_claude_6243386362552941358_P-GranularityMismatch_LOW_fa60735f_1087"
+      ]
+    },
+    "P-GranularityMismatch__MEDIUM": {
+      "total_available": 92,
+      "unique_levers_available": 11,
+      "levers_sampled": 10,
+      "levers_used": [
+        "Decade Trend from Daily Data",
+        "Individual Actions vs. Collective Goal",
+        "Long-range Trend Extrapolation",
+        "Micro-to-Macro Proportion",
+        "Nation from City Data",
+        "Nation from City Data.",
+        "Part-of-part Detail",
+        "Part-of-part Detail.",
+        "Single-Instance to Universal Rule",
+        "Subtype Policy Inquiry"
+      ],
+      "sample_ids": [
+        "RB-NQ_deepseek_-6737486169677690795_P-GranularityMismatch_MEDIUM_a3908f22_2002",
+        "RB-NQ_deepseek_-918571312056093750_P-GranularityMismatch_MEDIUM_aa2b620a_2200",
+        "RB-NQ_claude_199896377614951764_P-GranularityMismatch_MEDIUM_2431dc9b_0121",
+        "RB-NQ_gpt_-2060506905455252030_P-GranularityMismatch_MEDIUM_0db2a1dc_2386",
+        "RB-NQ_nova_7808442793714993461_P-GranularityMismatch_MEDIUM_71f7c6cd_3882",
+        "RB-NQ_nova_4941105400369114094_P-GranularityMismatch_MEDIUM_4ed17494_4352",
+        "RB-NQ_deepseek_-7066978684275822190_P-GranularityMismatch_MEDIUM_9f07dd70_1922",
+        "RB-NQ_deepseek_-8366545547296627039_P-GranularityMismatch_MEDIUM_79d5d5b5_1360",
+        "RB-NQ_claude_867176429412490099_P-GranularityMismatch_MEDIUM_ad7d87ec_0503",
+        "RB-NQ_nova_4925057086725798331_P-GranularityMismatch_MEDIUM_8884d629_4427"
+      ]
+    },
+    "P-GranularityMismatch__HIGH": {
+      "total_available": 92,
+      "unique_levers_available": 13,
+      "levers_sampled": 10,
+      "levers_used": [
+        "Abstract Moral Worth from Code",
+        "Century vs. Millisecond",
+        "City-block Image to Global Land-use",
+        "Continental Climate from Room Temp",
+        "Continental Climate from Room Temp.",
+        "Genome Detail from Species Count",
+        "Global Average from Street Data.",
+        "Molecular vs. Organism",
+        "Molecular vs. Organism.",
+        "World GDP from Single Firm Revenue"
+      ],
+      "sample_ids": [
+        "RB-NQ_deepseek_5911119091653953181_P-GranularityMismatch_HIGH_5d833045_1499",
+        "RB-NQ_nova_1023450971555923009_P-GranularityMismatch_HIGH_8d1545f3_4292",
+        "RB-NQ_claude_-7941948650465895222_P-GranularityMismatch_HIGH_246ee68f_0426",
+        "RB-NQ_nova_4344803622779505142_P-GranularityMismatch_HIGH_4f99d0bd_3853",
+        "RB-NQ_nova_-5083423407995797659_P-GranularityMismatch_HIGH_ae96930d_4168",
+        "RB-NQ_gpt_199896377614951764_P-GranularityMismatch_HIGH_1ca2f1d0_2362",
+        "RB-NQ_deepseek_-3563945110717053326_P-GranularityMismatch_HIGH_cf8bca33_1849",
+        "RB-NQ_claude_-8964430330382911432_P-GranularityMismatch_HIGH_84f00856_0742",
+        "RB-NQ_gpt_-2382302837416986186_P-GranularityMismatch_HIGH_2b6328c5_2721",
+        "RB-NQ_nova_-7066978684275822190_P-GranularityMismatch_HIGH_20f1481e_4210"
+      ]
+    },
+    "P-MissingInfo__LOW": {
+      "total_available": 92,
+      "unique_levers_available": 13,
+      "levers_sampled": 10,
+      "levers_used": [
+        "Delete Color Adjective",
+        "Drop Example Sentence",
+        "Drop Example Sentence.",
+        "Parenthetical Excise.",
+        "Remove City Phrase",
+        "Secondary Actor Cut",
+        "Secondary Actor Cut.",
+        "Strip Non-queried Statistic",
+        "Strip Non-queried Statistic.",
+        "Trim Month but Keep Year"
+      ],
+      "sample_ids": [
+        "RB-NQ_gpt_4925057086725798331_P-MissingInfo_LOW_7edac7a1_3365",
+        "RB-NQ_claude_700604097171850168_P-MissingInfo_LOW_7b1abf07_0131",
+        "RB-NQ_nova_3368186292408394314_P-MissingInfo_LOW_405e296c_4411",
+        "RB-NQ_nova_-3655952387338820756_P-MissingInfo_LOW_ee3b9e73_4039",
+        "RB-NQ_claude_7363398765815807969_P-MissingInfo_LOW_70fd90e6_0285",
+        "RB-NQ_gpt_-1176280233636154422_P-MissingInfo_LOW_819fadb5_2423",
+        "RB-NQ_nova_1626619710468103467_P-MissingInfo_LOW_ae23b16c_3837",
+        "RB-NQ_claude_-896127746191949637_P-MissingInfo_LOW_24654603_0025",
+        "RB-NQ_claude_-4173780285858774112_P-MissingInfo_LOW_d7ecf473_0512",
+        "RB-NQ_deepseek_-4879672631592131847_P-MissingInfo_LOW_b5eda8fb_1790"
+      ]
+    },
+    "P-MissingInfo__MEDIUM": {
+      "total_available": 92,
+      "unique_levers_available": 5,
+      "levers_sampled": 5,
+      "levers_used": [
+        "Answer Clause Excised",
+        "Missing Temporal Adjunct",
+        "Placeholder Citation",
+        "Placeholder Entity Substitution",
+        "Pronoun w/o Antecedent"
+      ],
+      "sample_ids": [
+        "RB-NQ_claude_-3908725222525421557_P-MissingInfo_MEDIUM_1a32abb3_0676",
+        "RB-NQ_gpt_-5299749370232228058_P-MissingInfo_MEDIUM_50c97e01_3450",
+        "RB-NQ_claude_6969539427365218166_P-MissingInfo_MEDIUM_f30b0824_1219",
+        "RB-NQ_deepseek_3105345941697760419_P-MissingInfo_MEDIUM_d1479b4c_1738",
+        "RB-NQ_nova_-458159261891926107_P-MissingInfo_MEDIUM_c45ce394_4016",
+        "RB-NQ_gpt_1023450971555923009_P-MissingInfo_MEDIUM_409c05fc_3186",
+        "RB-NQ_claude_7402184777947527945_P-MissingInfo_MEDIUM_8f0db5df_0229",
+        "RB-NQ_nova_8282063117132135457_P-MissingInfo_MEDIUM_4de59f1e_3800",
+        "RB-NQ_nova_-6992125597790283273_P-MissingInfo_MEDIUM_158b3c3a_3860",
+        "RB-NQ_gpt_2202689210581594515_P-MissingInfo_MEDIUM_0034cea4_2532"
+      ]
+    },
+    "P-MissingInfo__HIGH": {
+      "total_available": 92,
+      "unique_levers_available": 6,
+      "levers_sampled": 6,
+      "levers_used": [
+        "Agent Deletion",
+        "All Names Redacted",
+        "Answer Token Purge",
+        "Entirely Irrelevant Context",
+        "Patient Erasure",
+        "Verdict/Outcome Removal"
+      ],
+      "sample_ids": [
+        "RB-NQ_nova_-1176280233636154422_P-MissingInfo_HIGH_bcdcf6f8_3701",
+        "RB-NQ_gpt_-353209775069332597_P-MissingInfo_HIGH_f4145c73_3000",
+        "RB-NQ_nova_-3170493396531530980_P-MissingInfo_HIGH_56fd0096_4246",
+        "RB-NQ_gpt_-7941948650465895222_P-MissingInfo_HIGH_52f40e25_2651",
+        "RB-NQ_deepseek_5533906981191706877_P-MissingInfo_HIGH_c9a7b7b3_1374",
+        "RB-NQ_nova_5173446072294307095_P-MissingInfo_HIGH_133c52bd_4156",
+        "RB-NQ_nova_-8359866474144720253_P-MissingInfo_HIGH_3a19f92d_3619",
+        "RB-NQ_nova_8816667823188176068_P-MissingInfo_HIGH_c80b8b3f_4507",
+        "RB-NQ_gpt_-4621948696356225060_P-MissingInfo_HIGH_e18263b2_2296",
+        "RB-NQ_deepseek_8350528572960416643_P-MissingInfo_HIGH_2935ca50_1954"
+      ]
+    }
+  }
+}
